@@ -1,10 +1,6 @@
-# WeatherThing
+- deprecated at the moment (API keys haven't updated)
 
 A Python-based weather analysis application that studies weather patterns following natural disasters in specific US cities. The application combines historical storm data with real-time weather information to generate AI-powered scientific analysis reports.
-
-## Architecture
-
-![WeatherThing Functional Flow](diagram_e60cc177.png)
 
 ## Features
 
